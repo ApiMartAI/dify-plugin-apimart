@@ -1,0 +1,17 @@
+[
+  {
+    "id": "gpt-5.4",
+    "input": 2,
+    "output": 12
+  },
+  {
+    "id": "deepseek-v4.1-flash",
+    "input": 0.2286,
+    "output": 0.9143
+  },
+  {
+    "id": "claude-sonnet-5-5",
+    "input": 1.9,
+    "output": 9.5
+  }
+]
