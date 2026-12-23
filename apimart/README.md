@@ -33,4 +33,4 @@ Allow outbound HTTPS on port 443 to `api.apimart.ai`. The plugin uses `GET /v1/m
 
 For HTTP 401 or 403, check your key and model access. For HTTP 429, check your rate limits before retrying. For interrupted streams, check usage first. Never include your key or private prompts in a support request.
 
-See [PRIVACY.md](PRIVACY.md) for the data flow. Contact support@apimart.ai for help.
+See [PRIVACY.md](PRIVACY.md) for the data flow. Contact wangsan@apimart.ai for help.

@@ -12,4 +12,4 @@ The plugin uses request data in memory and creates no separate credential file, 
 
 ## Control and contact
 
-Remove the saved model credentials in Dify and revoke the dedicated key in APIMart to end access. These actions do not erase records already held by other services. Contact your Dify administrator about workspace data and support@apimart.ai about APIMart data or privacy requests.
+Remove the saved model credentials in Dify and revoke the dedicated key in APIMart to end access. These actions do not erase records already held by other services. Contact your Dify administrator about workspace data and wangsan@apimart.ai about APIMart data or privacy requests.

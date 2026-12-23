@@ -2,7 +2,7 @@ version: 0.0.1
 type: plugin
 author: apimartai
 repo: https://github.com/ApiMartAI/dify-plugin-apimart
-contact: support@apimart.ai
+contact: wangsan@apimart.ai
 network:
   domains:
     - api.apimart.ai
